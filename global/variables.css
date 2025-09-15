@@ -1,0 +1,9 @@
+:root{
+      --white: #ffffff;
+
+}
+
+div{
+    background-color: var(--white);
+}
+button
